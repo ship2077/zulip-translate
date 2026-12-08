@@ -1,0 +1,4 @@
+版本: 1.0.0
+文件: zulip-translate.user.js
+大小: 155415 字节
+SHA-256: c4e1f9fdfc1eae404c858ed71c6645ab0f6ca223388631335f151ad5c529556b
